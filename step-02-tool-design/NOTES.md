@@ -72,10 +72,8 @@ All four set `openWorldHint: false`. No tool takes a company or user id.
 
 Practice: 1 B, 2 A, 3 C, 4 D, 5 A, 6 B, 7 D, 8 A, 9 C, 10 D
 
-Write this in your own words: answer without AI and without your code open, then replace each `?` with your letter before you open the answers.
-
 ## Reflection
 
 - What I learned: I learned about the mcp tool annotations hints which helps agent to use them accordingly. 
-- What was hard and how I got past it: Nothing for now.
-- What I will learn next on my own: I'll learn about Cloudflare Workers with KV storage.
+- What was hard and how I got past it: At first I mixed up a tool's description, its input schema and its annotations. I got past it by working out that the description helps agent when to use it, the schema controls the input and output structure and limits, and the annotations are the hint for an agent that tells which tool is destructive or not.
+- What I will learn next on my own: how claude.ai's tool search picks tools, and how to word names for it.
